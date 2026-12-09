@@ -1,0 +1,12 @@
+# Publish only the companion code and the README.
+# Everything else in this folder (book sources, PDFs, marketing, build files) stays local.
+/*
+!/code/
+!/README.md
+!/.gitignore
+
+# Python and OS clutter inside code/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
