@@ -4,6 +4,14 @@ Companion code for **Statistics for Data Analysts and AI Engineers: Probability,
 
 Every output printed in the book was produced by running this code. All randomness is seeded, so rerunning a script reproduces the book's numbers.
 
+## Get the book
+
+- **Ebook:** [Statistics for Data Analysts and AI Engineers](https://shop.beacons.ai/aiengineeringinsider/e548f0af-a7b1-4f85-b193-a2292ce147d7)
+- **Free preview:** [read the preview (PDF)](https://drive.google.com/file/d/1v21oefamYH82NAc_ITvGhiIFnRrjtK7y/view?usp=sharing)
+- **Free for paid subscribers:** paid subscribers to the [AI Engineering Insider Substack](https://aiengineeringinsider.substack.com/subscribe) get the ebook at no extra cost.
+
+24 chapters and 269 pages: Python code with real outputs, 18 figures, 149 references, 100 drill questions with model answers, 42 questions reported from real interviews, 25 probability puzzles, and 10 case studies.
+
 ## Quick start
 
 ```bash
@@ -59,10 +67,11 @@ Chapter 24 (the question bank) has no code.
 
 ## About this repository
 
-This repository holds the companion code only. The book itself, *Statistics for Data Analysts and AI Engineers*, is published by AI Engineering Insider; see the links below.
+This repository holds the companion code only. The book itself, *Statistics for Data Analysts and AI Engineers*, is published by AI Engineering Insider; see [Get the book](#get-the-book) above.
 
 ## Links
 
-- Newsletter: https://aiengineeringinsider.substack.com/subscribe
+- Ebook: https://shop.beacons.ai/aiengineeringinsider/e548f0af-a7b1-4f85-b193-a2292ce147d7
+- Preview: https://drive.google.com/file/d/1v21oefamYH82NAc_ITvGhiIFnRrjtK7y/view?usp=sharing
+- Newsletter (paid subscribers get the ebook free): https://aiengineeringinsider.substack.com/subscribe
 - All guides: https://beacons.ai/aiengineeringinsider
-# statistics-for-ai-engineer
